@@ -38,5 +38,15 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-11-30": {
+    "warning_count": 1,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "14:54:22 WARNING openstates: no session provided, using active sessions: {'136'}"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
